@@ -10,7 +10,7 @@ export const initialMembers = [
     location: "Damascus",
     email: "amer@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSXKthL93qWKcwpcqXK-0-aZx7h5z6_K2Cr1VkSX3jRRRAguhDbuTzgpZC3&s=10"
   },
   {
     id: 2,
@@ -21,7 +21,7 @@ export const initialMembers = [
     location: "Remote",
     email: "sarah.j@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiCTY4Xnw7U76boIPz4T9x-YJ7pXdA-31gJILmY3JtKA&s=10"
   },
   {
     id: 3,
@@ -32,7 +32,7 @@ export const initialMembers = [
     location: "Damascus",
     email: "marcus@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://static.vecteezy.com/system/resources/thumbnails/060/815/263/small_2x/a-professional-man-in-a-suit-and-glasses-png.png"
   },
   {
     id: 4,
@@ -43,7 +43,7 @@ export const initialMembers = [
     location: "Remote",
     email: "elena@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://img.magnific.com/premium-psd/smiling-cartoon-woman_545677-9067.jpg?semt=ais_hybrid&w=740&q=80"
   }
 ];
 
@@ -57,7 +57,7 @@ export const extraMembersFromFile = [
     location: "Damascus",
     email: "tariq@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://static.vecteezy.com/system/resources/thumbnails/060/815/371/small_2x/illustration-of-a-businessman-with-glasses-and-a-red-tie-png.png"
   },
   {
     id: 6,
@@ -68,6 +68,6 @@ export const extraMembersFromFile = [
     location: "Remote",
     email: "nadia@team.io",
     status: "Active",
-    avatar: "https://images.unsplash.com/photo-1580489944761-15a19d654956?w=400&h=400&fit=crop&crop=face"
+    avatar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1COuC26H6fISZ25-0ac7RW17DQaHOh8yLtQ2gxm5pWNyCB45LLoO5eCYR&s=10"
   }
 ];
